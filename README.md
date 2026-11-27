@@ -3,6 +3,10 @@
 A compact dashboard card for one light in Home Assistant. Tap the icon to switch the light on or off, drag the bar to dim it, and tap the name to open its details.
 English and Norwegian (bokmål). [Norsk nedenfor](#norsk).
 
+| Light theme | Dark theme |
+|---|---|
+| ![Light Slider Card in a light theme](images/screenshot-light.png) | ![Light Slider Card in a dark theme](images/screenshot-dark.png) |
+
 - One slim row per light: icon, name with brightness, and a wide dimming bar that is easy to hit on a phone.
 - Uses the colours of your active Home Assistant theme in light and dark mode: the theme's light colour (`state-light-active-color`) for lights that are on, and the theme's card, text and divider colours for the rest.
 - Dragging the bar of a light that is off turns it on at that brightness.
