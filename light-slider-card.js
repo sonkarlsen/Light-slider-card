@@ -14,7 +14,7 @@
 (() => {
   "use strict";
   const TAG = "light-slider-card";
-  const VERSION = "1.0.0";
+  const VERSION = "1.0.1";
   if (customElements.get(TAG)) return;
 
   /* ---------- language ---------- */
